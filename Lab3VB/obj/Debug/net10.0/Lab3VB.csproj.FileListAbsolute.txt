@@ -1,0 +1,15 @@
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.AssemblyInfoInputs.cache
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.AssemblyInfo.cs
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.csproj.CoreCompileInputs.cache
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.sourcelink.json
+/workspaces/Lab3Vincent/Lab3VB/bin/Debug/net10.0/Lab3VB
+/workspaces/Lab3Vincent/Lab3VB/bin/Debug/net10.0/Lab3VB.deps.json
+/workspaces/Lab3Vincent/Lab3VB/bin/Debug/net10.0/Lab3VB.runtimeconfig.json
+/workspaces/Lab3Vincent/Lab3VB/bin/Debug/net10.0/Lab3VB.dll
+/workspaces/Lab3Vincent/Lab3VB/bin/Debug/net10.0/Lab3VB.pdb
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.dll
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/refint/Lab3VB.dll
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.pdb
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/Lab3VB.genruntimeconfig.cache
+/workspaces/Lab3Vincent/Lab3VB/obj/Debug/net10.0/ref/Lab3VB.dll
